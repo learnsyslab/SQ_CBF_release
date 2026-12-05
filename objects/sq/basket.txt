@@ -1,0 +1,29 @@
+Superquadric 1:
+center: [-0.003, -0.002, -0.048]
+scales: [0.135, 0.105, 0.014]
+exponents: [0.2, 0.2]
+rotation: [0.0, 0.0, 0.0]
+
+Superquadric 2:
+center: [0.0, 0.09, -0.005]
+scales: [0.135, 0.015, 0.06]
+exponents: [0.2, 0.2]
+rotation: [0.0, 0.0, 0.0]
+
+Superquadric 3:
+center: [-0.003, -0.092, 0.0]
+scales: [0.135, 0.015, 0.06]
+exponents: [0.2, 0.2]
+rotation: [0.0, 0.0, 0.0]
+
+Superquadric 4:
+center: [0.118, 0.0, -0.005]
+scales: [0.013, 0.105, 0.06]
+exponents: [0.2, 0.2]
+rotation: [-0.04998958203125003, 0.04998958203125003, 0.0012499999782947357]
+
+Superquadric 5:
+center: [-0.122, 0.0, -0.002]
+scales: [0.013, 0.105, 0.06]
+exponents: [0.2, 0.2]
+rotation: [-0.019995833104162152, -0.04999833318332347, -0.0004999999986109672]

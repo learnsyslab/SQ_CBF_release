@@ -1,0 +1,6 @@
+# Demo scene: a box beside the arm's start pose; examples/closed_loop.py moves it towards the arm (--object-speed 0 0.15 0).
+name: moving_box
+objects:
+  - {name: box, mesh: objects/box.obj, pose: [0.50, -0.50, 0.30, 0.0, 0.0, 0.0]}
+superquadrics:
+  - {name: box_body, attach: box, position: [0.0, 0.0, 0.0], rotation: [0.0, 0.0, 0.0], scale: [0.185, 0.065, 0.10], exponent: [0.2, 0.2]}

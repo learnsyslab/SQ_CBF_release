@@ -1,0 +1,5 @@
+Superquadric 1:
+center: [0.0, 0.0, 0.0]
+scales: [0.11, 0.08, 0.0085]
+exponents: [0.2, 0.2]
+rotation: [0.0, 0.0, 0.049999999999999996]

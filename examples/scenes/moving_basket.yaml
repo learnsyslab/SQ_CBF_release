@@ -1,0 +1,11 @@
+# Demo scene: one tracked object with five superquadrics (objects/sq/basket.txt), each with its own transform in the
+# object frame; examples/closed_loop.py moves it towards the arm (--object-speed 0 0.05 0).
+name: moving_basket
+objects:
+  - {name: basket, pose: [0.50, -0.45, 0.30, 0.0, 0.0, 0.3]}
+superquadrics:
+  - {name: basket_0, attach: basket, position: [-0.003, -0.002, -0.048], rotation: [0.0, 0.0, 0.0], scale: [0.135, 0.105, 0.014], exponent: [0.2, 0.2]}
+  - {name: basket_1, attach: basket, position: [0.0, 0.09, -0.005], rotation: [0.0, 0.0, 0.0], scale: [0.135, 0.015, 0.06], exponent: [0.2, 0.2]}
+  - {name: basket_2, attach: basket, position: [-0.003, -0.092, 0.0], rotation: [0.0, 0.0, 0.0], scale: [0.135, 0.015, 0.06], exponent: [0.2, 0.2]}
+  - {name: basket_3, attach: basket, position: [0.118, 0.0, -0.005], rotation: [-0.04998958203125003, 0.04998958203125003, 0.0012499999782947357], scale: [0.013, 0.105, 0.06], exponent: [0.2, 0.2]}
+  - {name: basket_4, attach: basket, position: [-0.122, 0.0, -0.002], rotation: [-0.019995833104162152, -0.04999833318332347, -0.0004999999986109672], scale: [0.013, 0.105, 0.06], exponent: [0.2, 0.2]}

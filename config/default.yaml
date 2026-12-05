@@ -1,0 +1,38 @@
+# Parameters of the SQ-CBF nodes. Override any subset with --config my.yaml (same layout; unknown keys are refused).
+robot:                          # superquadrics on the FR3 (sq_cbf/fr3.py: robot_superquadrics)
+  full_envelope: true           # two extra superquadrics on links 1 and 2 (13 in total)
+  with_camera: false            # wrist camera
+  with_finger: false            # gripper fingers
+self_collision: false           # also robot-robot pairs (otherwise robot vs. obstacles only)
+rate_hz: 100.0                  # obstacle publisher, distance workers, filter
+object_timeout_s: 0.5           # obstacle publisher: object twists are dropped when object_states is older than this
+
+distance:
+  workers: 4                    # processes the superquadric pairs are split over
+  hull_resolution: 101          # surface samples per direction of each superquadric's convex hull
+
+filter:
+  input_timeout_s: 0.25         # zero velocity while joint_states, nominal or sdf is older than this
+  solver: osqp                  # any CasADi QP plugin (osqp, qpoases, ...)
+  slack_weight: null            # null: hard CBF constraints; a number: soft constraints with this slack penalty
+  task_space_weight: true       # cost weight J^T J (+ I/2): deviate from the nominal command in task space
+  offset_sdf_m: 0.01            # h = distance - offset
+  class_k:                      # kappa(h); types: linear | quadratic | exponential | logarithmic | tanh
+    type_pos: linear
+    scale_pos: 1.5
+    type_neg: linear
+    scale_neg: 1.5              # too large is infeasible once something penetrates
+  manipulability:               # CBF on mu = sqrt(det(J J^T)), keeps the arm away from singularities
+    enabled: true
+    offset: 0.01                # h = mu - offset (mu at the zero configuration: 0.0866)
+    class_k_scale: 0.1
+
+topics:                         # relative names resolve in the node namespace (--ros-args -r __ns:=/right)
+  joint_states: joint_states
+  nominal: target_joint_uncertified       # JointState: velocity[0:7] is the reference controller's joint velocity
+  certified: target_joint                 # JointState: the nominal message with the certified velocity
+  obstacle_states: obstacle_shape_states  # Float64MultiArray: 13 per obstacle superquadric, p, q_xyzw, v, w (base frame)
+  object_states: object_states            # Float64MultiArray: 13 per scene object, p, q_xyzw, v (object origin), w
+  sdf: sdf_components                     # Float64MultiArray: stamp, distances [N], gradients [N, 2, 6]
+  penetration: penetration_flag           # Bool: some distance below -1 mm
+  markers: sq_markers                     # MarkerArray of the visualizer

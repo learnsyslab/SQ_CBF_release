@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sq-cbf"
+version = "0.1.0"
+description = "Superquadric control barrier function safety filter for the Franka FR3 (ROS 2)"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+# ROS 2 (rclpy, sensor_msgs, std_msgs, visualization_msgs) comes from the ROS installation
+dependencies = ["numpy", "pin", "casadi", "pyyaml"]
+
+[tool.setuptools.packages.find]
+include = ["sq_cbf*"]

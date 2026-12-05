@@ -1,0 +1,12 @@
+# Three vertical bars in front of the FR3.
+# Object poses in the robot base frame (fr3_link0); superquadrics from objects/sq/<object>.txt, each raised by 2.5 cm
+# in its object frame (the offset between the mapped scene and the robot base used in the experiments).
+
+objects:
+  - {name: bar_1, pose: [0.185, 0.2, 0.4, 0.0, 0.0, 0.0]}
+  - {name: bar_2, pose: [0.185, -0.2, 0.4, 0.0, 0.0, 0.0]}
+  - {name: bar_3, pose: [0.585, 0.0, 0.4, 0.0, 0.0, 1.5708]}
+superquadrics:
+  - {name: bar_1_0, attach: bar_1, position: [0.0, 0.0, 0.025], rotation: [0.0, 0.0, 0.0], scale: [0.045, 0.03, 0.4], exponent: [0.2, 0.2]}
+  - {name: bar_2_0, attach: bar_2, position: [0.0, 0.0, 0.025], rotation: [0.0, 0.0, 0.0], scale: [0.045, 0.03, 0.4], exponent: [0.2, 0.2]}
+  - {name: bar_3_0, attach: bar_3, position: [0.0, 0.0, 0.025], rotation: [0.0, 0.0, 0.0], scale: [0.045, 0.03, 0.4], exponent: [0.2, 0.2]}

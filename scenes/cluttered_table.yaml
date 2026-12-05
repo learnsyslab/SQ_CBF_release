@@ -1,0 +1,23 @@
+# Cluttered tabletop of the paper (Fig. 1): table, box, first-aid kit, shelf, laptop and spray bottle around the FR3.
+# Object poses in the robot base frame (fr3_link0); superquadrics from objects/sq/<object>.txt, each raised by 2.5 cm
+# in its object frame (the offset between the mapped scene and the robot base used in the experiments).
+
+objects:
+  - {name: table, pose: [0.0, 0.0, -0.055, 0.0, 0.0, 0.0]}
+  - {name: box, pose: [0.14768, -0.12189, 0.061997, 0.0, 0.0, 1.08481]}
+  - {name: first-aid-kit, pose: [0.085167, 0.24487, 0.064453, 0.0, 0.0, 0.472596]}
+  - {name: shelf, pose: [0.48449, -0.25716, 0.073812, 0.0, 0.0, -1.07807]}
+  - {name: laptop, pose: [0.47618, 0.20682, 0.040059, -0.0352685, 0.549593, 0.234938]}
+  - {name: spray, pose: [0.27407, -0.35981, 0.051823, 0.0, 0.0, 1.21834]}
+superquadrics:
+  - {name: table_0, attach: table, position: [0.0, 0.0, 0.025], rotation: [0.0, 0.0, 0.0], scale: [2, 2, 0.02], exponent: [0.2, 0.2]}
+  - {name: box_0, attach: box, position: [0.0, -0.003, 0.025], rotation: [0.0, 0.0, 0.04], scale: [0.185, 0.065, 0.1], exponent: [0.2, 0.2]}
+  - {name: first-aid-kit_0, attach: first-aid-kit, position: [0.0, 0.0, 0.03], rotation: [0.0, 0.0, 0.0], scale: [0.145, 0.065, 0.105], exponent: [0.2, 0.2]}
+  - {name: shelf_0, attach: shelf, position: [-0.005, 0.0, 0.057], rotation: [-0.0399947, -0.0399947, -0.0008], scale: [0.16, 0.107, 0.016], exponent: [0.2, 0.2]}
+  - {name: shelf_1, attach: shelf, position: [-0.133, 0.0, -0.015], rotation: [0.0, -0.03, 0.0], scale: [0.015, 0.105, 0.072], exponent: [0.2, 0.2]}
+  - {name: shelf_2, attach: shelf, position: [0.131, 0.0, -0.005], rotation: [0.0, -0.03, 0.0], scale: [0.015, 0.105, 0.072], exponent: [0.2, 0.2]}
+  - {name: laptop_0, attach: laptop, position: [-0.115, 0.005, 0.025], rotation: [0.0532542, 0.698692, -0.0776129], scale: [0.16, 0.19, 0.015], exponent: [0.2, 0.2]}
+  - {name: laptop_1, attach: laptop, position: [0.08, -0.01, 0.012], rotation: [-0.000927366, -0.600858, -0.0879745], scale: [0.16, 0.19, 0.015], exponent: [0.2, 0.2]}
+  - {name: spray_0, attach: spray, position: [0.0, 0.0, 0.008], rotation: [0.0, 0.0, 0.0], scale: [0.029, 0.029, 0.08], exponent: [0.3, 1]}
+  - {name: spray_1, attach: spray, position: [0.0, 0.0, 0.091], rotation: [0.0, 0.0, 0.0], scale: [0.017, 0.017, 0.014], exponent: [0.3, 1]}
+  - {name: spray_2, attach: spray, position: [0.0, 0.0, 0.113], rotation: [0.0, 0.0, 0.0], scale: [0.011, 0.011, 0.014], exponent: [0.3, 1]}
